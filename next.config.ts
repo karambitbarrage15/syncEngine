@@ -2,21 +2,11 @@ import {withSentryConfig} from "@sentry/nextjs";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  devIndicators:false,
+  devIndicators: false,
   /* config options here */
-  typescript:{
-    ignoreBuildErrors:true,
+  typescript: {
+    ignoreBuildErrors: true,
   },
- async redirects(){
-  return [
-    {
-source:"/",
-destination:"/workflows",
-permanent:false,
-    }
-  ];
-
- }
 };
 
 export default withSentryConfig(nextConfig, {

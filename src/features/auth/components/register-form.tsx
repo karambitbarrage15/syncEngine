@@ -155,7 +155,7 @@ name="confirmPassword" render={({field})=>(
      Confirm Password
     </FormLabel>
     <FormControl>
-      <Input type="confirm password" placeholder="***********"
+      <Input type="password" placeholder="***********"
       {...field}/>
     </FormControl>
     <FormMessage />
