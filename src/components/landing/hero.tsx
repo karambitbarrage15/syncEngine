@@ -33,7 +33,7 @@ export function Hero() {
                 "0 0 #0000004d, 0 9px 20px #0000004a, 0 37px 37px #00000042, 0 84px 50px #00000026, 0 149px 60px #0000000a, 0 233px 65px #00000003",
             }}
           >
-            <div className="w-full overflow-hidden rounded-2xl bg-gray-100 dark:bg-zinc-900 md:rounded-2xl md:p-4">
+            <div className="w-full overflow-hidden rounded-2xl bg-white md:rounded-2xl md:p-2">
               <div className="relative h-full w-full">
                 <Image
                   src="/use-cases/image.png"
