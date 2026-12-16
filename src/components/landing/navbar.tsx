@@ -15,13 +15,13 @@ export function Navbar() {
         <Link href="/" className="font-bold text-xl tracking-tighter flex items-center gap-2">
           <Image
             src="/logos/logo.svg"
-            alt="nodebase.ai"
+            alt="SyncEngine"
             width={72}
             height={72}
             className="w-10 h-10 object-contain"
           />
           <span className="font-bold text-xl tracking-tighter text-white">
-            Nodebase
+            SyncEngine
           </span>
         </Link>
 
@@ -87,6 +87,7 @@ export function Navbar() {
             Get Started
           </Link>
           <button
+            type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="p-1.5 text-neutral-400 hover:text-white focus:outline-none"
             aria-label="Toggle menu"

@@ -80,7 +80,7 @@ export function GlowingCard({
           )}
           style={{
             padding: `${borderWidth}px`,
-            background: `conic-gradient(from calc((var(--start) - var(--spread)) * 1deg), transparent 0deg, #fff, transparent calc(var(--spread) * 2deg))`,
+            background: `conic-gradient(from calc((var(--start) - var(--spread)) * 1deg), transparent 0deg, #dd7bbb 25deg, #e05d38 55deg, #d79f1e 90deg, #4c7894 125deg, transparent calc(var(--spread) * 2deg))`,
             WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
             WebkitMaskComposite: "xor",
             maskComposite: "exclude",

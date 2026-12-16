@@ -49,7 +49,7 @@ export function Features() {
       <div className="max-w-7xl mx-auto w-full px-4 md:px-8">
         <div className="mb-12 text-center">
           <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-neutral-200 to-neutral-500">
-            Why Choose <strong className="text-primary font-bold">Nodebase</strong>?
+            Why Choose <strong className="text-primary font-bold">SyncEngine</strong>?
           </h2>
           <p className="text-neutral-400 max-w-lg mx-auto">
             Packed with features to supercharge your automation development.

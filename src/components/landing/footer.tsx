@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Github, Linkedin } from "lucide-react";
+import { Github } from "lucide-react";
 
 export function Footer() {
   return (
@@ -16,13 +16,13 @@ export function Footer() {
               <Link className="flex items-center gap-3 mb-4" href="/">
                 <Image
                   src="/logos/logo.svg"
-                  alt="nodebase.ai"
+                  alt="SyncEngine"
                   width={56}
                   height={56}
                   className="w-10 h-10 object-contain"
                 />
                 <span className="font-bold text-xl tracking-tighter text-white">
-                  Nodebase
+                  SyncEngine
                 </span>
               </Link>
               <p className="text-neutral-400 text-sm max-w-md mb-6">
@@ -30,24 +30,14 @@ export function Footer() {
               </p>
               <div className="flex items-center gap-4 mt-auto">
                 <Link
-                  aria-label="Nodebase on GitHub"
+                  aria-label="SyncEngine on GitHub"
                   className="text-neutral-400 hover:text-white transition-colors"
-                  href="https://github.com/Raghav1428/nodebase"
+                  href="https://github.com/karambitbarrage15/syncEngine"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   <Github className="h-5 w-5" />
                   <span className="sr-only">GitHub</span>
-                </Link>
-                <Link
-                  aria-label="Raghav Seth on LinkedIn"
-                  className="text-neutral-400 hover:text-white transition-colors"
-                  href="http://www.linkedin.com/in/raghav-seth-a49902205"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Linkedin className="h-5 w-5" />
-                  <span className="sr-only">LinkedIn</span>
                 </Link>
               </div>
             </div>
@@ -100,7 +90,7 @@ export function Footer() {
 
         <div className="border-t border-neutral-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-neutral-500 text-sm">
-            © {new Date().getFullYear()} Nodebase. All rights reserved.
+            © {new Date().getFullYear()} SyncEngine. All rights reserved.
           </p>
         </div>
       </div>

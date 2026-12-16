@@ -27,18 +27,17 @@ export function Hero() {
 
           {/* 3D Tilted Workflow Canvas Mockup */}
           <div
-            className="max-w-5xl mt-0 mx-auto h-auto w-full border-4 border-[#6C6C6C] p-2 md:p-6 bg-[#222222] rounded-[30px] shadow-2xl transition-transform duration-500 hover:rotate-0"
+            className="max-w-5xl mt-0 mx-auto h-auto w-full border-4 border-[#6C6C6C] p-2 md:p-6 bg-[#222222] rounded-[30px] shadow-2xl transition-transform duration-500 [transform:scale(1.05)_rotateX(20deg)] hover:[transform:scale(1.02)_rotateX(0deg)]"
             style={{
               boxShadow:
                 "0 0 #0000004d, 0 9px 20px #0000004a, 0 37px 37px #00000042, 0 84px 50px #00000026, 0 149px 60px #0000000a, 0 233px 65px #00000003",
-              transform: "scale(1.05) rotateX(20deg)",
             }}
           >
             <div className="w-full overflow-hidden rounded-2xl bg-gray-100 dark:bg-zinc-900 md:rounded-2xl md:p-4">
               <div className="relative h-full w-full">
                 <Image
                   src="/use-cases/image.png"
-                  alt="IT Ops workflow - Provision accounts & sync"
+                  alt="SyncEngine visual workflow canvas"
                   width={1911}
                   height={929}
                   className="rounded-2xl object-cover h-full object-left-top w-full"

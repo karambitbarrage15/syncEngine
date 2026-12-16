@@ -67,8 +67,8 @@ export function Pricing() {
           </div>
 
           {/* Pro Plan */}
-          <div className="relative rounded-2xl p-8 border backdrop-blur-sm border-primary/50 bg-primary/5 flex flex-col justify-between">
-            <div className="absolute -top-3 right-6 rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground shadow-sm">
+          <div className="relative rounded-2xl p-8 border backdrop-blur-sm border-primary/50 bg-primary/5 shadow-2xl shadow-primary/10 flex flex-col justify-between">
+            <div className="absolute -top-3.5 right-6 rounded-full bg-primary px-3 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground shadow-sm">
               Most Popular
             </div>
 
